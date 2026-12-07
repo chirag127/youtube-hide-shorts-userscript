@@ -29,6 +29,22 @@ Setting persists via `GM_setValue`.
 - SPA nav (`yt-navigate-finish`, `popstate`) re-runs the redirect check on client-side route changes.
 - `@run-at document-start` fires the redirect before the Shorts player mounts, so no flash.
 
+## Run and test
+
+No build step. The script runs inside the userscript manager. Quick check:
+
+```sh
+node --check youtube-hide-shorts.user.js
+```
+
+There are no automated tests. Test by opening a `/shorts/<id>` URL after install.
+
+## Project layout
+
+- `youtube-hide-shorts.user.js`: the whole userscript.
+- `okf/`: knowledge bundle ([index](okf/index.md)).
+- `LICENSE`: MIT.
+
 ## Known limitations
 
 - Selectors track YouTube's current DOM. If YouTube renames `ytd-reel-shelf-renderer` etc., a Shorts shelf may briefly reappear until the selector is updated.
