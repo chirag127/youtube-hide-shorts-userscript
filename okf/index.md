@@ -13,7 +13,8 @@ Repository-local durable knowledge lives in this plain Markdown bundle.
 - Keep source context and uncertainty with each note; never store secrets or full transcripts.
 - Preserve existing notes and link historical documentation rather than moving or deleting them.
 - Auto-memory should contain only short pointers to this index and active context.
-- Shared workspace guidance and cross-repository navigation live in C:/ws/okf/index.md.
+- Agent rules and commands for this repository are in [AGENTS.md](../AGENTS.md).
+- Shared workspace guidance and cross-repository navigation live in the parent workspace's `okf/index.md`.
 
 ## Topics
 
